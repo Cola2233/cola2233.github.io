@@ -46,8 +46,6 @@ p { margin: .35rem 0 .85rem; }
 ul { padding-inline-start: 1.3rem; }
 .affiliation, .muted, time, .cv-date, .cv-header-side, .cv-after { color: var(--muted); }
 .affiliation { margin: .5rem 0 1.1rem; }
-#interests h2 { font-size: 1rem; margin: 1.25rem 0 .35rem; }
-#interests ul { margin: 0 0 1rem; }
 .profile-links { font-weight: 600; }
 .home-section, .cv-section { margin-top: 2rem; border-top: 1px solid var(--rule); padding-top: 1.35rem; }
 .entry + .entry, .cv-entry + .cv-entry { margin-top: 1.1rem; }
